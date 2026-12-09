@@ -10,8 +10,8 @@ Everything is written in **C++**.
 
 | Subject | Notes |
 |---|---|
-| **C++** | [Unit 1](CPP/Unit-1.md) · [Unit 2](CPP/Unit-2.md) · [Unit 3](CPP/Unit-3.md) |
-| **DSA** | [Unit 1](DSA/Unit-1.md) · [Unit 2](DSA/Unit-2.md) · [Unit 3](DSA/Unit-3.md) |
+| **C++** | [Unit 1](CPP/Unit-1.md) · [Unit 2](CPP/Unit-2.md) · [Unit 3](CPP/Unit-3.md) · [Unit 4](CPP/Unit-4.md) · [Unit 5](CPP/Unit-5.md) · [Unit 6](CPP/Unit-6.md) |
+| **DSA** | [Unit 1](DSA/Unit-1.md) · [Unit 2](DSA/Unit-2.md) · [Unit 3](DSA/Unit-3.md) · [Unit 4](DSA/Unit-4.md) · [Unit 5](DSA/Unit-5.md) · [Unit 6](DSA/Unit-6.md) |
 
 All the topics of a unit are in **one single file**. Just open the link and scroll.
 
@@ -19,8 +19,8 @@ All the topics of a unit are in **one single file**. Just open the link and scro
 
 | Subject | Question Bank | MCQs |
 |---|---|---|
-| **C++** | [Question Bank](CPP/Question-Bank.md) | [Unit 1](MCQ/Unit-1/CPP.md) · [Unit 2](MCQ/Unit-2/CPP.md) · [Unit 3](MCQ/Unit-3/CPP.md) |
-| **DSA** | [Question Bank](DSA/Question-Bank.md) | [Unit 1](MCQ/Unit-1/DSA.md) · [Unit 2](MCQ/Unit-2/DSA.md) · [Unit 3](MCQ/Unit-3/DSA.md) |
+| **C++** | [Question Bank](CPP/Question-Bank.md) | [Unit 1](MCQ/Unit-1/CPP.md) · [Unit 2](MCQ/Unit-2/CPP.md) · [Unit 3](MCQ/Unit-3/CPP.md) · [Unit 4](MCQ/Unit-4/CPP.md) · [Unit 5](MCQ/Unit-5/CPP.md) · [Unit 6](MCQ/Unit-6/CPP.md) |
+| **DSA** | [Question Bank](DSA/Question-Bank.md) | [Unit 1](MCQ/Unit-1/DSA.md) · [Unit 2](MCQ/Unit-2/DSA.md) · [Unit 3](MCQ/Unit-3/DSA.md) · [Unit 4](MCQ/Unit-4/DSA.md) · [Unit 5](MCQ/Unit-5/DSA.md) · [Unit 6](MCQ/Unit-6/DSA.md) |
 
 ---
 
@@ -109,6 +109,80 @@ All the **answers** are given at the bottom of the same file.
 24. Priority queues
 25. Deques
 
+## C++ Unit 4 topics
+
+31. Operator overloading: introduction and rules
+32. Unary operator overloading
+33. Binary operator overloading
+34. Type conversion: basic type to class type
+35. Type conversion: class type to basic type
+36. Inheritance basics: base class and derived class
+37. Types of inheritance: simple, multilevel, multiple, hierarchical
+38. Modes of inheritance: private, protected, public
+39. Overriding member functions
+40. Order of execution of constructors and destructors
+41. Resolving ambiguities in inheritance
+42. Virtual base class
+43. Aggregation and composition
+
+## DSA Unit 4 topics
+
+26. Introduction to recursion
+27. Towers of Hanoi
+28. Binary trees: complete and extended binary trees
+29. Memory representation of binary trees: linked and sequential
+30. Tree traversals: in-order, pre-order, post-order
+31. Binary search tree: introduction and searching
+32. BST insertion
+33. BST deletion
+34. Merge sort
+35. Quick sort
+
+## C++ Unit 5 topics
+
+44. Dynamic memory allocation using new and delete
+45. Dynamic constructors
+46. Memory leak and allocation failures
+47. Self-referential class
+48. Compile time and run time polymorphism
+49. Early binding and late binding
+50. Virtual functions
+51. Pure virtual functions, abstract and concrete classes
+52. Virtual destructors
+
+## DSA Unit 5 topics
+
+36. Heaps: introduction
+37. Heap insertion
+38. Heap deletion
+39. Heap sort
+40. Hashing: hash functions and hash table
+41. Open hashing (separate chaining)
+42. Closed hashing: linear probing
+43. Quadratic probing and double hashing
+
+## C++ Unit 6 topics
+
+53. Basics of exception handling and its mechanism
+54. Throwing mechanism
+55. Catching mechanism
+56. Rethrowing an exception
+57. Function templates
+58. Class templates
+59. Class template with inheritance
+60. Introduction to STL: containers, algorithms and iterators
+61. Container: vector
+62. Container: list
+
+## DSA Unit 6 topics
+
+44. Graphs: introduction and representation
+45. Breadth First Search (BFS)
+46. Depth First Search (DFS)
+47. Dijkstra's algorithm
+48. Bellman-Ford algorithm
+49. Floyd-Warshall algorithm
+
 ---
 
 ## How to run the programs
@@ -140,7 +214,3 @@ On Windows, use `program.exe` instead of `./program`.
 3. Run it and check that you get the same output.
 4. Close the file and try the **practice question** on your own.
 5. Only then look at the answer.
-
----
-
-*More units will be added later.*

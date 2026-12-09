@@ -1,4 +1,4 @@
-# DSA — Question Bank (Unit 1, Unit 2 & Unit 3)
+# DSA — Question Bank (Units 1 to 6)
 
 Basic to advanced questions for practice. All coding here is in **C++**, same as class.
 (Note: in the DSA MCQ exam, code snippets are given in **C** — practice that separately in the
@@ -407,6 +407,409 @@ Coding questions have no fixed answer — check your output against what the que
 
 ---
 
+## Unit 4
+
+### 26. Introduction to recursion
+
+**Basic**
+1. What is recursion? What is a recursive function?
+2. What are the base case and the recursive case? What happens if there is no base case?
+
+**Intermediate**
+3. Which data structure is used by the computer to handle recursive calls? Show the calls made
+   for `fact(3)` and how the answers come back.
+4. Write a recursive C++ function to find the sum of the digits of a number (e.g. `1234 → 10`).
+
+**Advanced**
+5. Give three differences between recursion and iteration.
+6. Write a recursive C++ function for the n-th Fibonacci number. Draw the call tree for `fib(4)`
+   and count the calls. Why is this method slow?
+
+### 27. Towers of Hanoi
+
+**Basic**
+1. State the three rules of the Towers of Hanoi puzzle.
+2. How many moves are needed for `n` disks? Find the moves for `n = 3` and `n = 5`.
+
+**Intermediate**
+3. Write the three recursive steps to move `n` disks from peg A to peg C using peg B.
+4. Write all the moves for `n = 3` disks (A to C using B).
+
+**Advanced**
+5. Write a C++ program for Towers of Hanoi using recursion that prints every move and the total
+   number of moves.
+6. Show that the number of moves `T(n)` follows `T(n) = 2T(n-1) + 1`, and that this gives
+   `T(n) = 2ⁿ - 1`.
+
+### 28. Binary trees — introduction, complete and extended binary trees
+
+**Basic**
+1. What is a binary tree? Why is a tree called a non-linear data structure?
+2. Define: root, leaf, sibling, level, and depth of a tree.
+
+**Intermediate**
+3. What is a complete binary tree? Draw one complete and one non-complete binary tree with 6
+   nodes.
+4. What is the maximum number of nodes at level `L`, and in a tree of depth `d`?
+
+**Advanced**
+5. What is an extended binary tree (2-tree)? What are internal and external nodes? Convert a
+   small binary tree of your choice into a 2-tree and check that `N_E = N_I + 1`.
+6. Write a C++ program that builds a binary tree using linked nodes and prints the total number
+   of nodes, the number of leaves, and the depth using recursion.
+
+### 29. Memory representation of binary trees
+
+**Basic**
+1. Name the two ways to represent a binary tree in memory.
+2. What three parts does a node have in the linked representation?
+
+**Intermediate**
+3. In the sequential (array) representation with the root at index 1, write the index of the
+   left child, right child and parent of the node at index `k`. Also write them for an array that
+   starts at index 0.
+4. Why is the array representation bad for a skewed tree? Show with a small example.
+
+**Advanced**
+5. Give four differences between the linked and the sequential representation.
+6. Write a C++ program that stores a binary tree in an array (root at index 1) and prints the
+   children and parent of every node.
+
+### 30. Tree traversals — in-order, pre-order, post-order
+
+**Basic**
+1. What is tree traversal? Write the order of visiting nodes in pre-order, in-order and
+   post-order.
+
+**Intermediate**
+2. Draw the expression tree for `(A + B) * (C - D)` and write its pre-order, in-order and
+   post-order traversals. How are they related to prefix, infix and postfix?
+3. Write recursive C++ functions for pre-order, in-order and post-order traversal.
+
+**Advanced**
+4. The in-order traversal is `D B E A F C G` and the pre-order traversal is `A B D E C F G`.
+   Draw the tree and write its post-order traversal.
+5. Can we build a unique tree from only the pre-order and post-order traversals? Explain.
+
+### 31. Binary search tree — introduction and searching
+
+**Basic**
+1. What is a binary search tree? Write its rules.
+2. Which traversal of a BST gives the values in sorted order?
+
+**Intermediate**
+3. Write the steps to search for a key in a BST. Show the path followed when searching for 40 in
+   the BST made from `50, 30, 70, 20, 40, 60, 80`.
+4. How do you find the smallest and the largest value in a BST?
+
+**Advanced**
+5. What is the best-case and worst-case time for searching in a BST? When does the worst case
+   happen?
+6. Write a C++ program to search for a key in a BST, both recursively and using a loop.
+
+### 32. BST — insertion
+
+**Basic**
+1. Where is a new node always added in a BST — as a leaf or as an internal node?
+
+**Intermediate**
+2. Insert `40, 20, 60, 10, 30, 50, 70, 35` into an empty BST. Draw the tree and write its
+   in-order traversal.
+3. What happens if the values are inserted in sorted order (e.g. `10, 20, 30, 40`)? Draw the tree.
+
+**Advanced**
+4. Write a recursive C++ function to insert a value into a BST (do not insert duplicates). Use it
+   to build a BST and print its in-order traversal.
+
+### 33. BST — deletion
+
+**Basic**
+1. What are the three cases of deleting a node from a BST?
+
+**Intermediate**
+2. What is the in-order successor of a node? How do we find it?
+3. In the BST made from `50, 30, 70, 20, 40, 60, 80`, delete 30 and then 50. Draw the tree after
+   each deletion.
+
+**Advanced**
+4. Write a recursive C++ function to delete a node from a BST, handling all three cases.
+5. Why does using the in-order successor (or predecessor) keep the BST property correct?
+
+### 34. Merge sort
+
+**Basic**
+1. What is the divide and conquer method? Name its three steps.
+2. What is the base case of merge sort?
+
+**Intermediate**
+3. Sort `[8 3 5 1 9 2]` using merge sort. Show every divide and merge step.
+4. Write the time complexity of merge sort in the best, average and worst case. How much extra
+   memory does it need?
+
+**Advanced**
+5. Write a C++ program for merge sort using recursion.
+6. Is merge sort stable? Why does using `<=` (and not `<`) while merging matter?
+
+### 35. Quick sort
+
+**Basic**
+1. What is a pivot in quick sort? What does the partition step do?
+
+**Intermediate**
+2. Do one partition of `[50 20 80 10 40 30]` using the last item as the pivot. Show the array
+   after each swap.
+3. Write the best, average and worst case time of quick sort. When does the worst case happen?
+
+**Advanced**
+4. Write a C++ program for quick sort using recursion (last item as pivot).
+5. Give four differences between merge sort and quick sort.
+
+---
+
+## Unit 5
+
+### 36. Heaps — introduction
+
+**Basic**
+1. What is a heap? Which two rules must every heap follow?
+2. What is a complete binary tree? Draw one complete and one not complete binary tree.
+3. What is the difference between a max-heap and a min-heap? Where is the largest item in a
+   max-heap?
+
+**Intermediate**
+4. A heap is stored in an array with index starting from `0`. Write the formulas for the parent,
+   left child and right child of the node at index `i`.
+5. Is the array `[100, 80, 90, 85, 70]` a max-heap? Explain using the index formulas.
+
+**Advanced**
+6. Write a C++ function `bool isMaxHeap(int arr[], int n)` that checks whether an array is a
+   max-heap. Test it on two arrays: one that is a max-heap and one that is not.
+
+### 37. Heap insertion
+
+**Basic**
+1. When a new item is inserted into a heap, where is it placed first?
+2. What is "reheap up" (bubble up)?
+
+**Intermediate**
+3. Insert the keys `5, 3, 17, 10, 84, 19, 6, 22, 9` one by one into an empty max-heap. Write the
+   final array.
+4. What is the time complexity of inserting one item into a heap of `n` items? Why?
+
+**Advanced**
+5. Write a C++ program to insert items into a **min-heap** stored in an array. Print the array
+   after every insertion.
+
+### 38. Heap deletion
+
+**Basic**
+1. Which item is always deleted from a heap?
+2. After removing the root, which item is moved to the root's place?
+
+**Intermediate**
+3. In "reheap down" for a max-heap, why do we swap with the **bigger** child and not the smaller
+   one?
+4. Delete the root from the max-heap `[90, 60, 80, 20, 50, 70]`. Show the array after deletion.
+
+**Advanced**
+5. Write a C++ program for a **priority queue** using a max-heap, with `insert()`, `deleteMax()`
+   and `display()` functions.
+
+### 39. Heap sort
+
+**Basic**
+1. Name the two phases of heap sort.
+2. What is the time complexity of heap sort in the best, average and worst case?
+
+**Intermediate**
+3. In phase 1 (build heap), why do we start heapify from index `n/2 - 1` and not from `n - 1`?
+4. Build a max-heap from the array `[4, 10, 3, 5, 1]` using heapify (bottom-up). Write the
+   array after the heap is built.
+
+**Advanced**
+5. Write a C++ program for heap sort that sorts an array in **descending** order (hint: use a
+   min-heap).
+6. Is heap sort stable? Does it need extra memory? Compare it with merge sort on these two
+   points.
+
+### 40. Hashing — hash table, hash functions and collisions
+
+**Basic**
+1. What is hashing? What are a hash table and a hash function?
+2. What is a collision in hashing?
+3. What is the load factor? Write its formula.
+
+**Intermediate**
+4. Find the hash value of the keys `4321` and `9876` (2-digit addresses) using (a) the division
+   method with `m = 97`, (b) the mid-square method, (c) the folding method.
+5. In the division method, why is the table size `m` usually chosen as a prime number?
+
+**Advanced**
+6. Write a C++ program that reads `n` keys, finds the slot of each key using `h(k) = k mod m`,
+   and counts how many collisions happen.
+
+### 41. Open hashing (separate chaining)
+
+**Basic**
+1. What is separate chaining? Why is it called "open hashing"?
+2. In separate chaining, can the load factor be more than 1? Why?
+
+**Intermediate**
+3. Insert the keys `23, 43, 13, 27, 33, 19, 9` into a hash table of size `10` using
+   `h(k) = k mod 10` and separate chaining (add at the end of the list). Draw the table.
+4. Give two advantages and two disadvantages of separate chaining.
+
+**Advanced**
+5. Write a C++ program for a hash table using separate chaining, with `insert()`, `search()`,
+   `remove()` and `display()` functions.
+
+### 42. Closed hashing — linear probing
+
+**Basic**
+1. What is closed hashing (open addressing)? How is it different from separate chaining?
+2. Write the formula for linear probing.
+
+**Intermediate**
+3. Insert the keys `7, 36, 18, 62, 25, 47` into a hash table of size `11` using
+   `h(k) = k mod 11` and linear probing. Show the final table.
+4. What is primary clustering? Why does it make search slower?
+5. In linear probing, why can't we simply make a slot empty when we delete a key?
+
+**Advanced**
+6. Write a C++ program for a hash table using linear probing, with `insert()`, `search()` and
+   `remove()` (use a special `DELETED` mark for deleted slots).
+
+### 43. Quadratic probing and double hashing
+
+**Basic**
+1. Write the formula for quadratic probing and for double hashing.
+2. In double hashing, why must `h2(k)` never be `0`?
+
+**Intermediate**
+3. Insert the keys `7, 36, 18, 62, 25, 47` into a hash table of size `11` using
+   `h(k) = k mod 11` and **quadratic probing**. Show the final table.
+4. Insert the same keys into a table of size `11` using **double hashing** with
+   `h1(k) = k mod 11` and `h2(k) = 5 - (k mod 5)`. Show the final table.
+5. What is secondary clustering? Which collision method removes both primary and secondary
+   clustering?
+
+**Advanced**
+6. Write a C++ program that inserts the same keys into three tables using linear probing,
+   quadratic probing and double hashing, and prints the total number of probes (slots tried)
+   for each method.
+
+---
+
+## Unit 6
+
+### 44. Graphs — introduction, terminology and representation
+
+**Basic**
+1. What is a graph? What are vertices and edges?
+2. What is the difference between a directed and an undirected graph? What is a weighted graph?
+3. Define degree, path and cycle with a small example.
+
+**Intermediate**
+4. An undirected graph has 6 vertices and 8 edges. What is the sum of the degrees of all
+   vertices? What is the maximum number of edges an undirected graph with `n` vertices can have?
+5. Draw the adjacency matrix and the adjacency list of the undirected graph with edges
+   `A-B, A-C, B-D, C-D`.
+6. Compare the adjacency matrix and the adjacency list (memory, checking an edge, best use).
+
+**Advanced**
+7. Write a C++ program that stores a directed graph in an adjacency matrix and prints the
+   in-degree and out-degree of every vertex.
+
+### 45. Breadth First Search (BFS)
+
+**Basic**
+1. What is BFS? Which data structure does it use?
+2. Why do we keep a `visited[]` array in BFS?
+
+**Intermediate**
+3. An undirected graph has the edges `A-B, A-D, B-C, B-E, D-E, E-F, C-F`. Write the BFS order
+   starting from `A` (take neighbours in alphabetical order). Show the queue after each step.
+4. What is the time complexity of BFS with (a) an adjacency list, (b) an adjacency matrix?
+
+**Advanced**
+5. Write a C++ program that uses BFS to find the smallest number of edges from a source vertex to
+   every other vertex of an unweighted graph.
+
+### 46. Depth First Search (DFS)
+
+**Basic**
+1. What is DFS? Which data structure does it use?
+2. Give three differences between BFS and DFS.
+
+**Intermediate**
+3. For the graph of topic 45, question 3, write the DFS order starting from `A` (take neighbours
+   in alphabetical order).
+4. Write a recursive C++ function for DFS using an adjacency list.
+
+**Advanced**
+5. Write a C++ program that uses DFS to count the number of connected components in an undirected
+   graph.
+6. Write a C++ program for DFS using your own stack (no recursion). In which order must the
+   neighbours be pushed to get the same order as recursive DFS?
+
+### 47. Shortest path — Dijkstra's algorithm
+
+**Basic**
+1. What problem does Dijkstra's algorithm solve? Is it greedy?
+2. What does "relaxing an edge" mean? Write the relaxation condition.
+
+**Intermediate**
+3. An undirected graph has the edges `A-B 7, A-C 9, A-F 14, B-C 10, B-D 15, C-D 11, C-F 2,
+   D-E 6, E-F 9`. Find the shortest distance from `A` to every vertex using Dijkstra's algorithm.
+   Show the `dist[]` table after each step.
+4. Why does Dijkstra's algorithm not work when the graph has negative edge weights? Give a small
+   example.
+
+**Advanced**
+5. Write a C++ program for Dijkstra's algorithm that also prints the shortest **path** (not just
+   the distance) to every vertex. What is its time complexity?
+
+### 48. Bellman-Ford algorithm
+
+**Basic**
+1. When should we use Bellman-Ford instead of Dijkstra?
+2. How many times does Bellman-Ford relax all the edges? Why that many?
+
+**Intermediate**
+3. A directed graph has vertices `A, B, C, D, E` and these edges, checked in this order:
+   `A→B -1, A→C 4, B→C 3, B→D 2, B→E 2, D→B 1, D→C 5, E→D -3`. Run Bellman-Ford from `A` and
+   find the shortest distances.
+4. What is a negative cycle? How does Bellman-Ford detect it?
+
+**Advanced**
+5. Write a C++ program for Bellman-Ford using an array of edges (`struct Edge {u, v, w}`). It
+   should print the distances, or print a message if a negative cycle is found.
+
+### 49. Floyd-Warshall algorithm
+
+**Basic**
+1. What is the all-pairs shortest path problem? Which algorithm solves it?
+2. Write the main formula of Floyd-Warshall.
+
+**Intermediate**
+3. Find the final shortest distance matrix using Floyd-Warshall for the directed graph whose
+   weight matrix is (vertices 1 to 4):
+   ```
+        1    2    3    4
+   1    0    5    ∞   10
+   2    ∞    0    3    ∞
+   3    ∞    ∞    0    1
+   4    ∞    ∞    ∞    0
+   ```
+4. What is the time and space complexity of Floyd-Warshall? How can it detect a negative cycle?
+
+**Advanced**
+5. Write a C++ program for Floyd-Warshall that prints the matrix after every value of `k`.
+6. Make a table comparing Dijkstra, Bellman-Ford and Floyd-Warshall (problem solved, negative
+   edges, negative cycle detection, time complexity).
+
+---
+
 # Answers
 
 ## Unit 1
@@ -573,3 +976,311 @@ Coding questions have no fixed answer — check your output against what the que
     **stack** if we insert and delete at the **same** end (e.g. `insertRear` + `deleteRear`), and
     as a **queue** if we insert at one end and delete at the other (e.g. `insertRear` +
     `deleteFront`).
+
+## Unit 4
+
+44. Recursion = a function **calls itself** to solve a smaller problem of the same type. Such a
+   function is called a **recursive function**. Base case = the stopping condition that gives an
+   answer directly with no more calls (e.g. `fact(1) = 1`). Recursive case = the part where the
+   function calls itself with a **smaller** input (e.g. `n * fact(n - 1)`). With **no base case**,
+   the function calls itself forever, the call memory runs out and the program crashes
+   (**stack overflow**).
+45. The computer uses a **stack** (the call stack). `fact(3)` calls `fact(2)`, which calls
+   `fact(1)`; these are pushed in that order. `fact(1)` returns 1 first (it is on top), then
+   `fact(2)` returns `2 × 1 = 2`, then `fact(3)` returns `3 × 2 = 6` (LIFO). Sum of digits:
+   base case `n == 0 → 0`; recursive case `n % 10 + sumDigits(n / 10)`. For 1234:
+   `4 + 3 + 2 + 1 + 0` = **10**.
+46. Recursion vs iteration: (1) recursion = a function calls itself; iteration = a loop repeats
+   statements. (2) recursion stops at the base case; iteration stops when the loop condition
+   becomes false. (3) recursion uses extra stack memory for every call and is usually slower;
+   iteration needs no extra memory for calls. (4) a missing base case gives stack overflow; a wrong
+   loop condition gives an infinite loop.
+47. Fibonacci: `fib(0) = 0`, `fib(1) = 1`, `fib(n) = fib(n-1) + fib(n-2)`. `fib(4)` makes **9**
+   calls: fib(4), fib(3), fib(2), fib(1), fib(0), fib(1), fib(2), fib(1), fib(0). It is slow
+   (about `O(2ⁿ)`) because the same values (like `fib(2)`) are found again and again.
+48. Rules of Towers of Hanoi: (1) move only one disk at a time; (2) only the top disk of a peg can
+   be moved; (3) a bigger disk can never be placed on a smaller disk. Moves needed = `2ⁿ - 1`:
+   `n = 3` → **7**, `n = 5` → **31**.
+49. To move `n` disks from A to C using B: (1) move the top `n - 1` disks from A to B (using C);
+   (2) move the biggest disk from A to C; (3) move the `n - 1` disks from B to C (using A).
+   Base case: `n = 1` → move the disk directly. Moves for `n = 3`: A→C, A→B, C→B, A→C, B→A, B→C,
+   A→C (7 moves; disk 3 moves in move 4).
+50. Steps (1) and (3) each need `T(n-1)` moves and step (2) needs 1 move, so
+   `T(n) = 2T(n-1) + 1` with `T(1) = 1`. This gives `T(1) = 1, T(2) = 3, T(3) = 7, T(4) = 15`, ...
+   each value is one less than a power of 2, so `T(n) = 2ⁿ - 1`.
+51. Binary tree = a tree in which every node has **at most two** children (left and right). It is
+   either empty, or a root with a left subtree and a right subtree. A tree is **non-linear**
+   because its items are stored in levels (a hierarchy), not in a single line. Root = the top
+   node, with no parent. Leaf = a node with no children. Siblings = nodes with the same parent.
+   Level = distance from the root (root is level 0). Depth = number of levels in the tree (the
+   number of nodes on the longest path from the root).
+52. Complete binary tree = every level is completely full **except maybe the last**, and the nodes
+   of the last level are **as far left as possible**. Example with 6 nodes: `A(B(D, E), C(F, -))`
+   is complete; `A(B(D, E), C(-, F))` is **not** complete (gap on the left of F). Maximum nodes
+   at level `L` = `2^L`; maximum nodes in a tree of depth `d` = `2^d - 1`.
+53. Extended binary tree (2-tree) = a binary tree in which every node has **either 0 or 2**
+    children. Nodes with 2 children are **internal nodes**; nodes with 0 children are **external
+    nodes**. To convert a binary tree, add a new external node wherever a child is missing. Always
+    `N_E = N_I + 1`. Example: `A(B, C)` has 3 nodes; adding two external nodes under B and two
+    under C gives `N_I = 3`, `N_E = 4` = 3 + 1.
+54. Two ways: **linked** representation and **sequential (array)** representation. In the linked
+    representation every node has three parts: `INFO` (data), `LEFT` (address of the left child)
+    and `RIGHT` (address of the right child). A pointer `ROOT` points to the root.
+55. Root at index 1: left child = `2k`, right child = `2k + 1`, parent = `⌊k/2⌋`. Root at
+    index 0: left child = `2k + 1`, right child = `2k + 2`, parent = `(k - 1) / 2`. The array
+    method is bad for a **skewed** tree because empty boxes are kept for every missing node: a
+    right-skewed tree A → B → C (3 nodes) uses indexes 1, 3 and 7, so it needs 7 boxes and 4 are
+    wasted.
+56. Linked vs sequential: (1) linked uses pointers, sequential uses index formulas; (2) linked
+    wastes no space for missing nodes, sequential does; (3) linked needs extra memory for two
+    pointers per node, sequential does not; (4) insertion/deletion is easy in linked, while the
+    array size is fixed; (5) finding the parent is easy in sequential (`k/2`) but hard in linked.
+    Sequential is best for complete binary trees.
+57. Traversal = visiting every node of the tree exactly once. Pre-order = Root, Left, Right.
+    In-order = Left, Root, Right. Post-order = Left, Right, Root.
+58. Expression tree of `(A + B) * (C - D)`: root `*`, left child `+` (with A, B), right child `-`
+    (with C, D). Pre-order = `* + A B - C D` (**prefix**), in-order = `A + B * C - D` (**infix**,
+    without brackets), post-order = `A B + C D - *` (**postfix**).
+59. Root = `A` (first in pre-order). In-order `D B E | A | F C G` → left subtree `{D, B, E}`, right
+    subtree `{F, C, G}`. Left root = `B` with children D, E; right root = `C` with children F, G.
+    Post-order = **`D E B F G C A`**.
+60. **No** (not in general). Pre-order and post-order do not tell us whether a single child is a
+    left or a right child. Example: `A` with left child `B`, and `A` with right child `B`, both
+    have pre-order `A B` and post-order `B A`. We need the **in-order** with one of them.
+61. BST = a binary tree where for every node, all values in the left subtree are **smaller**, all
+    values in the right subtree are **bigger**, and both subtrees are also BSTs. The **in-order**
+    traversal of a BST gives the values in sorted (ascending) order.
+62. Search: start at the root; if the node is NULL → not found; if key equals the node → found;
+    if key is smaller → go left; if bigger → go right; repeat. Searching 40 in the BST of
+    `50, 30, 70, 20, 40, 60, 80`: **50 → 30 → 40** (found). Smallest value = keep going **left**
+    from the root (20); largest = keep going **right** (80).
+63. Search time = `O(h)` where `h` is the depth. Best/average case (balanced tree) =
+    **O(log n)**. Worst case = **O(n)**, when the tree is **skewed** (for example, the values were
+    inserted in sorted order), so it behaves like a linked list.
+64. A new node is always added as a **leaf**. BST of `40, 20, 60, 10, 30, 50, 70, 35`: root 40;
+    20 (left) with children 10 and 30; 60 (right) with children 50 and 70; 35 becomes the right
+    child of 30. In-order = `10 20 30 35 40 50 60 70`.
+65. If values are inserted in sorted order (`10, 20, 30, 40`), every new value goes to the right,
+    so the tree becomes a **right-skewed** tree (10 → 20 → 30 → 40, one long chain). Searching
+    then takes `O(n)` time.
+66. Three cases of deletion: (1) **leaf** node → just remove it; (2) node with **one child** →
+    replace the node by its child; (3) node with **two children** → copy the in-order successor's
+    value into the node, then delete the successor. In-order successor = the **smallest value in
+    the right subtree** (go right once, then keep going left).
+67. BST of `50, 30, 70, 20, 40, 60, 80`. Delete **30** (two children): successor = 40; copy 40
+    into the node and delete the old 40 → tree: 50 (left 40 with left child 20; right 70 with 60,
+    80). Delete **50** (two children): successor = 60; copy 60 into the root and delete the old 60
+    → tree: 60 (left 40 with left child 20; right 70 with right child 80). In-order:
+    `20 40 60 70 80`.
+68. The in-order successor is the **next bigger** value after the deleted value. It is bigger than
+    every value in the left subtree and smaller than every other value in the right subtree, so
+    putting it in the deleted node's place keeps the BST rule. The
+    in-order predecessor (largest in the left subtree) works in the same way from the other side.
+69. Divide and conquer = solve a problem by (1) **divide**: break it into smaller parts,
+    (2) **conquer**: solve each part (recursively), (3) **combine**: join the answers. Merge sort's
+    base case: a part with **0 or 1** item is already sorted (`low >= high`).
+70. `[8 3 5 1 9 2]` → divide into `[8 3 5]` and `[1 9 2]` → `[8 3] [5]` and `[1 9] [2]`.
+    Merges: `[8]+[3] → [3 8]`; `[3 8]+[5] → [3 5 8]`; `[1]+[9] → [1 9]`; `[1 9]+[2] → [1 2 9]`;
+    `[3 5 8]+[1 2 9] → [1 2 3 5 8 9]`. Merge sort takes **O(n log n)** in the best, average and
+    worst case, and needs **O(n)** extra memory for the temporary array.
+71. Merge sort is **stable** (equal items keep their original order). When the front items of the
+    left and right parts are equal, `<=` takes the item from the **left** part first, so the item
+    that came first stays first. With `<`, the right item would be taken first and the order of
+    equal items could change.
+72. Pivot = the item chosen to divide the array (here, the last item). Partition rearranges the
+    array so that items smaller than the pivot are on its left and bigger items are on its right;
+    the pivot ends at its **final sorted position**. Partition of `[50 20 80 10 40 30]`, pivot 30:
+    20 < 30 → swap a[0], a[1] → `20 50 80 10 40 30`; 10 < 30 → swap a[1], a[3] →
+    `20 10 80 50 40 30`; at the end swap a[2] with the pivot → `20 10 30 50 40 80` (pivot at
+    index 2).
+73. Quick sort: best and average **O(n log n)**, worst **O(n²)**. The worst case happens when the
+    pivot is always the smallest or biggest item, e.g. an **already sorted** array with the last
+    (or first) item as pivot — every partition leaves one part empty.
+74. Merge sort vs quick sort: (1) merge sort divides into equal halves; quick sort divides around
+    a pivot. (2) merge sort does its work in the merge step; quick sort in the partition step.
+    (3) merge sort is `O(n log n)` always; quick sort is `O(n²)` in the worst case. (4) merge sort
+    needs `O(n)` extra memory; quick sort sorts in place. (5) merge sort is stable; quick sort is
+    not.
+
+## Unit 5
+
+75. Heap = a special binary tree that follows two rules: (1) **shape rule** — it is a complete
+   binary tree; (2) **order rule** (heap property) — every parent is compared with its children
+   in a fixed way. Complete binary tree = every level is full except maybe the last, and the last
+   level is filled from left to right with no gaps. Max-heap = every parent `>=` its children, so
+   the **largest** item is at the **root**. Min-heap = every parent `<=` its children, so the
+   **smallest** item is at the root.
+76. Index from 0: parent = `(i - 1) / 2`, left child = `2*i + 1`, right child = `2*i + 2`.
+   `[100, 80, 90, 85, 70]` is **not** a max-heap: `85` is at index 3, its parent is at
+   `(3 - 1) / 2 = 1`, which is `80`, and `80 < 85`.
+77. A new item is first placed at the **end** of the array (the next free place on the last
+   level), so the tree stays complete. Reheap up = compare the new item with its parent and swap
+   if it is bigger (in a max-heap); repeat until the parent is bigger or the item reaches the
+   root.
+78. Inserting `5, 3, 17, 10, 84, 19, 6, 22, 9` gives the max-heap **`84 22 19 17 10 5 6 3 9`**.
+   Insertion is **O(log n)**, because the new item moves up at most the height of the tree, and
+   the height of a complete tree is about `log2(n)`.
+79. Deletion always removes the **root** (largest item in a max-heap). The **last** item of the
+   array is moved to the root, and the size becomes one less; then reheap down is done. We swap
+   with the **bigger** child because that child becomes the parent of the other child — since it
+   is the bigger one, it is still `>=` the other child, so the heap property stays correct. If we
+   swapped with the smaller child, the new parent would be smaller than the other child.
+80. Deleting the root from `[90, 60, 80, 20, 50, 70]`: move `70` to the root → children `60, 80`,
+   bigger is `80` → swap → `70` has no children now → stop. Result: **`80 60 70 20 50`**.
+81. Phase 1: **build a max-heap** from the array. Phase 2: **repeatedly swap the root with the
+   last item**, make the heap one smaller, and heapify the root. Heap sort is **O(n log n)** in
+   the best, average and worst case. We start from `n/2 - 1` because it is the **last parent**;
+   all items after it are leaves, and a leaf is already a heap (it has no children), so there is
+   nothing to do for them.
+82. Building a max-heap from `[4, 10, 3, 5, 1]`: index 1 (`10`) is bigger than its children
+   `5, 1` → no swap; index 0 (`4`) → bigger child is `10` → swap → `10 4 3 5 1`; then `4` →
+   bigger child is `5` → swap. Result: **`10 5 3 4 1`**. Heap sort is **not stable** and is
+   **in place** (O(1) extra memory). Merge sort is **stable** but needs **O(n)** extra memory
+   for merging.
+83. Hashing = finding the storage place of a key directly by using a formula on the key, so that
+   search takes about O(1) time. Hash table = the array where keys are stored (each box is a
+   slot). Hash function = the formula `h(k)` that changes a key into a slot number. Collision =
+   two **different** keys get the **same** slot. Load factor `α = n / m` (number of keys stored
+   / number of slots).
+84. `4321`: division `4321 mod 97` = **53**; mid-square `4321² = 18671041` → **71**; folding
+    `43 + 21` = **64**. `9876`: division `9876 mod 97` = **79**; mid-square `9876² = 97535376`
+    → **35**; folding `98 + 76 = 174` → ignore carry → **74**. (Mid-square: 4th and 5th digits
+    from the right.) A **prime** `m` spreads the keys more evenly over the slots. If `m` is like
+    10 or 100, `k mod m` depends only on the last digits of the key, so many keys collide.
+85. Separate chaining = every slot of the table is the head of a **linked list**, and all keys
+    with the same slot are stored in that list. It is called **open hashing** because keys are
+    stored **outside** the table (in the lists). The load factor **can be more than 1**, because
+    each list can grow without limit, so the table never becomes full.
+86. `h(k) = k mod 10` for `23, 43, 13, 27, 33, 19, 9`:
+    slot 3 → `23 → 43 → 13 → 33`, slot 7 → `27`, slot 9 → `19 → 9`, all other slots empty.
+    Advantages: the table never becomes full; delete is easy. Disadvantages: extra memory for
+    pointers; if many keys go to one slot, that list becomes long and search becomes slow
+    (worst case O(n)).
+87. Closed hashing (open addressing) = all keys are stored **inside the table itself**; on a
+    collision we probe other slots until an empty one is found. In separate chaining, keys are
+    kept in linked lists outside the table. Linear probing: `h(k, i) = (h(k) + i) mod m`,
+    `i = 0, 1, 2, ...`.
+88. Linear probing, `m = 11`, keys `7, 36, 18, 62, 25, 47`: `7 → 7`, `36 → 3`, `18 → 7, 8` →
+    8, `62 → 7, 8, 9` → 9, `25 → 3, 4` → 4, `47 → 3, 4, 5` → 5. Final table: slot 3 = 36,
+    4 = 25, 5 = 47, 7 = 7, 8 = 18, 9 = 62; all others empty.
+89. Primary clustering = in linear probing, full slots join into long blocks. Any key that
+    lands anywhere in a block must walk to its end, so the block grows even more and search
+    needs many probes. We cannot simply empty a slot on delete, because search stops at an
+    empty slot — a key placed **after** that slot (because of an earlier collision) would then
+    never be found. So we put a **DELETED** mark instead: search skips it, insert can reuse it.
+90. Quadratic probing: `h(k, i) = (h(k) + i²) mod m`. Double hashing:
+    `h(k, i) = (h1(k) + i * h2(k)) mod m`. `h2(k)` must never be `0`, otherwise
+    `h1(k) + i * 0` is the same slot every time, and we would check the same full slot forever.
+91. Quadratic probing, `m = 11`, keys `7, 36, 18, 62, 25, 47`: `7 → 7`, `36 → 3`, `18 → 7, 8`
+    → 8, `62 → 7, 8, (7+4)%11 = 0` → 0, `25 → 3, 4` → 4, `47 → 3, 4, (3+4) = 7, (3+9)%11 = 1`
+    → 1. Final table: slot 0 = 62, 1 = 47, 3 = 36, 4 = 25, 7 = 7, 8 = 18; all others empty.
+92. Double hashing with `h2(k) = 5 - (k mod 5)`: `7 → 7`, `36 → 3`, `18`: `h1 = 7` (full),
+    `h2 = 2` → 9; `62`: `h1 = 7` (full), `h2 = 3` → 10; `25`: `h1 = 3` (full), `h2 = 5` → 8;
+    `47`: `h1 = 3` (full), `h2 = 3` → 6. Final table: slot 3 = 36, 6 = 47, 7 = 7, 8 = 25,
+    9 = 18, 10 = 62; all others empty.
+93. Secondary clustering = keys that get the **same** starting slot always follow the **same**
+    probe sequence (this happens in linear and quadratic probing). **Double hashing** removes both
+    primary and secondary clustering, because the jump size `h2(k)` depends on the key, so two
+    keys with the same start usually follow different paths.
+
+## Unit 6
+
+94. Graph = a non-linear data structure `G = (V, E)` made of **vertices** (nodes, the points) and
+   **edges** (the lines joining two vertices). In an **undirected** graph an edge `u–v` can be
+   used both ways; in a **directed** graph every edge has a direction (`u → v` does not mean
+   `v → u`). In a **weighted** graph every edge has a number (cost, distance, time). **Degree** =
+   number of edges touching a vertex (for directed graphs: in-degree and out-degree). **Path** = a
+   sequence of vertices where each one is joined to the next, e.g. `A → B → D`. **Cycle** = a path
+   that starts and ends at the same vertex, e.g. `A → B → D → C → A`.
+95. Sum of degrees = 2 × number of edges = 2 × 8 = **16** (each edge is counted at both its ends).
+   Maximum edges in an undirected graph with `n` vertices = **`n(n-1)/2`** (for a directed graph,
+   `n(n-1)`). For edges `A-B, A-C, B-D, C-D`:
+   adjacency matrix (order A, B, C, D) — row A: `0 1 1 0`, row B: `1 0 0 1`, row C: `1 0 0 1`,
+   row D: `0 1 1 0`; adjacency list — `A: B C`, `B: A D`, `C: A D`, `D: B C`.
+96. Adjacency matrix: memory `O(V²)`, checking an edge `u–v` is `O(1)`, best for **dense** graphs.
+   Adjacency list: memory `O(V + E)`, checking an edge needs a search of the list, best for
+   **sparse** graphs (most real graphs). For in/out-degree in a directed graph using a matrix:
+   out-degree of `i` = sum of **row** `i`, in-degree of `i` = sum of **column** `i`.
+97. BFS (Breadth First Search) visits the graph **level by level** — first the start vertex, then
+   all its neighbours, then their neighbours, and so on. It uses a **queue**. The `visited[]`
+   array is needed because a graph can have cycles; without it the same vertex would be added
+   again and again and BFS would never stop.
+98. Edges `A-B, A-D, B-C, B-E, D-E, E-F, C-F`, BFS from A: dequeue A → add B, D (queue `B D`);
+   dequeue B → add C, E (queue `D C E`); dequeue D → nothing new (queue `C E`); dequeue C → add F
+   (queue `E F`); dequeue E → nothing new (queue `F`); dequeue F → queue empty.
+   BFS order = **A B D C E F**. Time: (a) adjacency list **O(V + E)**, (b) adjacency matrix
+   **O(V²)**. In an unweighted graph, the BFS level of a vertex = smallest number of edges from
+   the source.
+99. DFS (Depth First Search) goes **as deep as possible** along one path and then **backtracks**.
+   It uses a **stack** (or recursion, which uses the call stack). Differences: BFS uses a queue,
+   DFS uses a stack; BFS goes level by level, DFS goes deep first; BFS gives the shortest path
+   (fewest edges) in an unweighted graph, DFS does not. Uses of DFS: cycle detection, connected
+   components, maze solving, topological sort.
+100. For the same graph, DFS from A: A → B (first neighbour) → C (B's first unvisited neighbour) →
+   F → E → D. DFS order = **A B C F E D**. In the stack (non-recursive) version, the neighbours must
+   be pushed in **reverse** order (largest first), so that the smallest neighbour is on the top
+   and is visited first — then the order is the same as recursive DFS. To count connected
+   components, call DFS from every vertex that is still unvisited; the number of such calls is
+   the number of components.
+101. Dijkstra's algorithm solves the **single-source shortest path** problem (shortest distance
+   from one source to all other vertices) when all edge weights are **non-negative**. It is a
+   **greedy** algorithm: each time it picks the not-yet-done vertex with the smallest distance.
+   **Relaxing** an edge `u → v` (weight `w`) means checking if going through `u` is shorter:
+   `if (dist[u] + w < dist[v]) dist[v] = dist[u] + w;`
+102. For the graph `A-B 7, A-C 9, A-F 14, B-C 10, B-D 15, C-D 11, C-F 2, D-E 6, E-F 9` from A:
+
+   | Pick | A | B | C | D | E | F |
+   |---|---|---|---|---|---|---|
+   | start | 0 | ∞ | ∞ | ∞ | ∞ | ∞ |
+   | A | 0 | 7 | 9 | ∞ | ∞ | 14 |
+   | B | 0 | 7 | 9 | 22 | ∞ | 14 |
+   | C | 0 | 7 | 9 | 20 | ∞ | 11 |
+   | F | 0 | 7 | 9 | 20 | 20 | 11 |
+   | D | 0 | 7 | 9 | 20 | 20 | 11 |
+   | E | 0 | 7 | 9 | 20 | 20 | 11 |
+
+   Shortest distances: **A = 0, B = 7, C = 9, D = 20, E = 20, F = 11**.
+103. Dijkstra **never changes** a vertex after it is marked done. With a negative edge, a path
+    found later can be shorter, but it is ignored. Example (directed): `A→B 2, A→C 5, C→B -4`.
+    Dijkstra marks B done with distance 2, then later finds `A→C→B` = 5 − 4 = 1, but B is already
+    done, so it wrongly keeps 2. Time complexity: **O(V²)** with an array (simple loop),
+    **O((V + E) log V)** with a min-heap (priority queue). To print the path, store `parent[v]`
+    whenever `dist[v]` is improved, and walk back from `v` to the source.
+104. Use **Bellman-Ford** when the graph has **negative edge weights**, or when we must check for a
+    negative cycle (Dijkstra can do neither). It relaxes **all** edges **`V - 1` times**, because a
+    shortest path can have at most `V - 1` edges, and after pass `i` every shortest path with up to
+    `i` edges is correct. Time complexity: **O(V × E)**.
+105. Edges `A→B -1, A→C 4, B→C 3, B→D 2, B→E 2, D→B 1, D→C 5, E→D -3`, from A. Pass 1: B = -1,
+    C = 4, then B→C = -1 + 3 = 2, B→D = 1, B→E = 1, D→B no change, D→C no change, E→D = 1 − 3 =
+    -2. Passes 2, 3 and 4 make no more changes. Shortest distances: **A = 0, B = -1, C = 2,
+    D = -2, E = 1**, and there is **no negative cycle**.
+106. A **negative cycle** is a cycle whose total weight is less than 0; going around it again and
+    again makes the path cheaper every time, so shortest paths are not defined. Bellman-Ford
+    detects it with **one extra pass** after the `V - 1` passes: if any edge can **still** make a
+    distance smaller, there is a negative cycle.
+107. **All-pairs shortest path** = find the shortest distance between **every** pair of vertices.
+    **Floyd-Warshall** solves it (dynamic programming). Formula, for `k = 1 to n` (outer loop),
+    then all `i`, `j`: **`D[i][j] = min(D[i][j], D[i][k] + D[k][j])`** — "is it shorter to go
+    from `i` to `j` through `k`?"
+108. For the given matrix: D1 = D0 (nothing comes into vertex 1, so no change). D2 (through 2):
+    `1→3` = 5 + 3 = 8. D3 (through 3): `1→4` = 8 + 1 = 9 < 10, and `2→4` = 3 + 1 = 4. D4: no
+    change. Final matrix:
+    ```
+         1    2    3    4
+    1    0    5    8    9
+    2    ∞    0    3    4
+    3    ∞    ∞    0    1
+    4    ∞    ∞    ∞    0
+    ```
+109. Floyd-Warshall: time **O(V³)** (three nested loops), space **O(V²)** (the matrix). It works
+    with negative edges but not with negative cycles. A negative cycle is detected if any
+    **diagonal** value `D[i][i]` becomes **negative** at the end.
+110. Comparison:
+
+    | | Dijkstra | Bellman-Ford | Floyd-Warshall |
+    |---|---|---|---|
+    | Problem | Single source | Single source | All pairs |
+    | Negative edges | No | Yes | Yes |
+    | Detects negative cycle | No | Yes (extra pass) | Yes (negative diagonal) |
+    | Method | Greedy | Relax all edges `V - 1` times | Dynamic programming |
+    | Time | `O(V²)` / `O((V + E) log V)` | `O(V × E)` | `O(V³)` |

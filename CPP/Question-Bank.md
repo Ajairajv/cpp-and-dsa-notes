@@ -1,4 +1,4 @@
-# C++ — Question Bank (Unit 1, Unit 2 & Unit 3)
+# C++ — Question Bank (Units 1 to 6)
 
 Basic to advanced questions for practice. Theory questions need short written answers.
 Coding questions must be **typed and run** in a compiler, not just read.
@@ -492,6 +492,504 @@ Coding questions have no fixed answer — check your output against what the que
 
 ---
 
+## Unit 4
+
+### 31. Operator overloading, introduction and rules
+
+**Basic**
+1. What is operator overloading? Which keyword is used for it?
+2. Name any four operators that cannot be overloaded.
+3. Is operator overloading compile-time or run-time polymorphism?
+
+**Intermediate**
+4. Write any four rules of operator overloading.
+5. Write a class `Complex` and overload `+` to add two complex numbers.
+
+**Advanced**
+6. Write a class `Complex` that overloads `+`, `-` and `==`. Add, subtract and compare two objects
+   in `main()`.
+
+### 32. Unary operator overloading
+
+**Basic**
+1. What is a unary operator? Give three examples.
+2. How many arguments does a unary operator function take as a member? As a friend?
+3. How does the compiler tell postfix `++` apart from prefix `++`?
+
+**Intermediate**
+4. Write a class `Counter` that overloads prefix `++` and postfix `++`.
+5. Predict the values of `c` and `r` after `Counter c(5); Counter r = c++;`.
+
+**Advanced**
+6. Write a class `Point` (x, y) that overloads unary `-` (to make both values negative), prefix
+   `++` and postfix `--`. Show all three in `main()`.
+
+### 33. Binary operator overloading
+
+**Basic**
+1. How many arguments does a binary operator function take as a member? As a friend?
+2. For `p1 + p2` with a member function, which object calls the function?
+
+**Intermediate**
+3. Write a class `Distance` (feet, inches) that overloads `+` to add two distances.
+4. Why must `3 * p` be overloaded using a friend function and not a member function?
+
+**Advanced**
+5. Write a class `Matrix` (2 x 2) that overloads `+` as a member function and `*` (with an `int`
+   on the left side) as a friend function.
+
+### 34. Type conversion, basic type to class type
+
+**Basic**
+1. Name the three kinds of type conversion between a class and other types.
+2. Which function is used to convert a basic type into a class type?
+
+**Intermediate**
+3. Write a class `Time` that converts an `int` (total minutes) into hours and minutes using
+   `Time t = 135;`.
+4. What does the `explicit` keyword do when written before a one-argument constructor?
+
+**Advanced**
+5. Write a class `Days` (years, weeks, days) that converts an `int` number of days into a `Days`
+   object. Test it with `Days d = 400;` and then `d = 50;`.
+
+### 35. Type conversion, class type to basic type
+
+**Basic**
+1. What is a casting operator (conversion) function? Write its syntax.
+2. Write the rules of a casting operator function.
+
+**Intermediate**
+3. Write a class `Time` (hours, minutes) with `operator int()` that returns the total minutes.
+4. How can an object of class `A` be converted into an object of class `B`? Give both ways.
+
+**Advanced**
+5. Write a class `Money` (rupees, paise) that can be created from a `double` (basic → class) and can
+   be converted back to a `double` (class → basic). Show both conversions in `main()`.
+
+### 36. Inheritance basics, base class and derived class
+
+**Basic**
+1. What is inheritance? Write its syntax.
+2. What are a base class and a derived class? Give their other names.
+3. Write any three advantages of inheritance.
+
+**Intermediate**
+4. Which things are not inherited by a derived class?
+5. Write a base class `Person` (name, age) and a derived class `Student` (roll). Print all details
+   using a `Student` object.
+
+**Advanced**
+6. Write a base class `Account` (account number, balance) and a derived class `Savings` that adds
+   an interest rate and a function to add interest to the balance.
+
+### 37. Types of inheritance
+
+**Basic**
+1. Name the five types of inheritance.
+2. Draw the diagram of multilevel and hierarchical inheritance.
+3. What is hybrid inheritance?
+
+**Intermediate**
+4. Write a program to show multiple inheritance: `Father` and `Mother` → `Child`.
+5. Write a program to show multilevel inheritance: `Vehicle` → `Car` → `SportsCar`.
+
+**Advanced**
+6. Write a program to show hierarchical inheritance: base class `Shape` with `Circle` and
+   `Rectangle` derived from it. Each derived class finds its own area.
+
+### 38. Modes of inheritance, private, protected and public
+
+**Basic**
+1. What are the three modes of inheritance?
+2. What is the default mode of inheritance for a `class`? For a `struct`?
+3. What is the difference between `private` and `protected` members?
+
+**Intermediate**
+4. Make a table showing what `public`, `protected` and `private` members of a base class become in
+   all three modes.
+5. A base class has a `private` member `a`. How can a derived class use its value?
+
+**Advanced**
+6. Write a program with one base class and three derived classes (public, protected and private
+   mode). Show in comments which statements give errors in `main()` and in a further derived class.
+
+### 39. Overriding member functions
+
+**Basic**
+1. What is function overriding?
+2. How can the base class version of an overridden function be called?
+
+**Intermediate**
+3. Write three differences between function overloading and function overriding.
+4. Write a class `Animal` with `sound()` and a class `Dog` that overrides it.
+
+**Advanced**
+5. Write a base class `Employee` with `show()` and derived classes `Manager` and `Clerk` that both
+   override `show()`. Inside each `show()`, first call `Employee::show()` and then print extra details.
+
+### 40. Order of execution of constructors and destructors
+
+**Basic**
+1. In which order are constructors called in multilevel inheritance? And destructors?
+2. In multiple inheritance, what decides the order of base class constructors?
+
+**Intermediate**
+3. Predict the output of `class C : public B, public A` when every constructor prints its name.
+4. How does a derived class pass values to a base class parameterized constructor?
+
+**Advanced**
+5. Write a three-level program `A → B → C` where each class has a parameterized constructor that
+   receives its value from the next class. Print messages in every constructor and destructor.
+
+### 41. Resolving ambiguities in inheritance
+
+**Basic**
+1. What is ambiguity in inheritance?
+2. In which two situations does ambiguity happen?
+
+**Intermediate**
+3. Two base classes both have a function `show()`. Write two ways to call each one from a child
+   object.
+4. Is a function with the same name in a base and a derived class (single inheritance) ambiguous?
+   Why or why not?
+
+**Advanced**
+5. Write a program with classes `Printer` and `Scanner` both having `show()`, a child `AllInOne`,
+   and resolve the ambiguity in two different ways.
+
+### 42. Virtual base class
+
+**Basic**
+1. What is the diamond problem?
+2. What is a virtual base class? Write its syntax.
+
+**Intermediate**
+3. Without `virtual`, how many times is the grandparent constructor called in the diamond case?
+   With `virtual`?
+4. What three problems are solved by making the grandparent a virtual base class?
+
+**Advanced**
+5. Write a program: `Student` (roll) → `Test` (marks) and `Sports` (score) using virtual
+   inheritance → `Result` that prints roll, marks, score and total.
+
+### 43. Aggregation and composition
+
+**Basic**
+1. What is the difference between an "is-a" and a "has-a" relationship?
+2. What is composition? What is aggregation?
+
+**Intermediate**
+3. Write any three differences between aggregation and composition.
+4. Give two real-life examples each of aggregation and composition.
+
+**Advanced**
+5. Write a program with a class `Car` that contains an `Engine` object (composition) and a class
+   `Department` that holds a pointer to a `Teacher` (aggregation). Show, using destructor messages,
+   that the engine dies with the car but the teacher lives after the department is destroyed.
+
+---
+
+## Unit 5
+
+### 44. Dynamic memory allocation using `new` and `delete`
+
+**Basic**
+1. What is dynamic memory allocation? Where is this memory taken from (stack or heap)?
+2. Write the syntax to allocate and free one `int`, and an array of `n` ints.
+3. What is the difference between `delete` and `delete[]`?
+
+**Intermediate**
+4. Write two differences between `new`/`delete` and `malloc()`/`free()`.
+5. Write a program that creates a dynamic array of `n` integers, fills it, and prints the sum and
+   the average. Free the memory at the end.
+
+**Advanced**
+6. Write a class `Student` with a constructor and a destructor that print messages. Create one
+   object with `new` and an array of 3 objects with `new[]`, then delete both. Explain the output.
+
+### 45. Dynamic constructors
+
+**Basic**
+1. What is a dynamic constructor?
+2. Why must a class with a dynamic constructor also have a destructor?
+
+**Intermediate**
+3. Write a class `MyString` whose constructor takes a `const char*` and allocates exactly
+   `strlen + 1` bytes for it. Add `show()` and a destructor.
+4. Why does a class with a dynamic constructor usually also need a deep-copy copy constructor?
+
+**Advanced**
+5. Write a class `Matrix` whose constructor takes rows and columns and allocates a 2D array
+   dynamically. Add functions to fill and print it, and free all the memory in the destructor.
+
+### 46. Memory leak and allocation failures
+
+**Basic**
+1. What is a memory leak?
+2. What does a normal `new` do when memory is not available? What does `new(nothrow)` do?
+3. Which header gives `bad_alloc` and `nothrow`?
+
+**Intermediate**
+4. Write any three common reasons for a memory leak and how to avoid each.
+5. Spot the error: `int *p = new int[5]; p = new int[10]; delete[] p;` — what is wrong?
+
+**Advanced**
+6. Write a program that tries to allocate a very large array, first with normal `new` inside
+   `try`/`catch (bad_alloc &e)`, then with `new(nothrow)`, and prints a proper message in both
+   cases.
+
+### 47. Introduction to self-referential class
+
+**Basic**
+1. What is a self-referential class? Give an example.
+2. Why can a class not have an object of its own class as a member, but can have a pointer?
+
+**Intermediate**
+3. Write a class `Node` and link 3 nodes (10, 20, 30) manually. Print the list using a loop.
+4. Name any three data structures that are built using self-referential classes.
+
+**Advanced**
+5. Write a program that builds a linked list of `n` nodes using a loop, prints it, counts the
+   nodes, finds the largest value, and deletes all nodes at the end.
+
+### 48. Compile time and run time polymorphism
+
+**Basic**
+1. What is polymorphism? Give a real-life example.
+2. Name the two types of polymorphism and how each is achieved in C++.
+
+**Intermediate**
+3. Write any four differences between compile time and run time polymorphism.
+4. What is the difference between function overloading and function overriding?
+
+**Advanced**
+5. Write one program that shows both types: an overloaded function `area()` (for a square and a
+   rectangle), and a virtual function `draw()` overridden in two derived classes.
+
+### 49. Early binding and late binding
+
+**Basic**
+1. What is binding? What are early binding and late binding?
+2. Which type of binding is used for normal (non-virtual) functions?
+
+**Intermediate**
+3. A base class pointer points to a derived class object and calls a function that is **not**
+   virtual. Which version runs, and why?
+4. Predict the output: a base class has a non-virtual `f()` and a virtual `g()`, both overridden
+   in the derived class. Call both through a base pointer to a derived object.
+
+**Advanced**
+5. Write a program that calls the same function through (i) the object, (ii) a base pointer and
+   (iii) a base reference — once without `virtual` and once with `virtual`. Explain each output.
+
+### 50. Virtual functions
+
+**Basic**
+1. What is a virtual function? Write its syntax.
+2. Write any four rules of virtual functions.
+
+**Intermediate**
+3. Explain in simple words what the vtable and vptr are.
+4. Write a class `Vehicle` with a virtual function `wheels()`, and derive `Car` and `Bike` that
+   override it. Call it through a base class pointer.
+
+**Advanced**
+5. Write a class `Employee` with a virtual function `salary()`. Derive `Manager` and `Intern`.
+   Store different employees in an array of `Employee*` and print each salary and the total in one
+   loop.
+
+### 51. Pure virtual functions, abstract class and concrete class
+
+**Basic**
+1. What is a pure virtual function? Write its syntax.
+2. What is an abstract class? What is a concrete class?
+3. Can we create an object of an abstract class? Can we create a pointer to it?
+
+**Intermediate**
+4. Write an abstract class `Shape` with a pure virtual function `area()`, and two concrete
+   classes `Circle` and `Square`.
+5. What happens if a derived class does not override the pure virtual function of its base class?
+
+**Advanced**
+6. Write an abstract class `Account` with a pure virtual function `interest()`. Derive `Savings`
+   and `FixedDeposit` with different interest rates. Use an array of `Account*` to print the
+   interest of each account.
+
+### 52. Virtual destructors
+
+**Basic**
+1. What is a virtual destructor? Write its syntax.
+2. Can a constructor be virtual? Can a destructor be virtual?
+
+**Intermediate**
+3. In what order do the destructors run when `delete p;` is used on `Base *p = new Derived;`
+   with a virtual base destructor?
+4. What problem happens if the base class destructor is not virtual?
+
+**Advanced**
+5. Write a program where the derived class allocates memory in its constructor and frees it in
+   its destructor. Delete the object through a base pointer and show that both destructors run
+   because the base destructor is virtual.
+
+---
+
+## Unit 6
+
+### 53. Basics of exception handling, exception handling mechanism
+
+**Basic**
+1. What is an exception? Give two examples of run-time errors.
+2. Name the three keywords used for exception handling in C++.
+3. What is the difference between a compile-time error and an exception?
+
+**Intermediate**
+4. Write a program that divides two numbers and uses `try`, `throw` and `catch` to handle division
+   by zero.
+5. What happens to the statements written after `throw` inside the same `try` block?
+
+**Advanced**
+6. Explain the complete flow of control in a `try-catch` block, (a) when no exception is thrown and
+   (b) when an exception is thrown. What happens if no `catch` block matches?
+
+### 54. Throwing mechanism
+
+**Basic**
+1. Write the general syntax of `throw`.
+2. Can an object of a class be thrown as an exception? Why is it useful?
+3. Name any two standard exception classes from `<stdexcept>`. What does `what()` return?
+
+**Intermediate**
+4. Write a function `checkAge(int age)` that throws a string message if the age is negative.
+   Call it inside a `try` block in `main()`.
+5. What happens to the remaining statements of a function when it throws an exception?
+
+**Advanced**
+6. Write a class `LowBalance` and a function `withdraw(int balance, int amount)` that throws a
+   `LowBalance` object (storing the shortage) when the amount is more than the balance. Catch it
+   in `main()` and print the shortage.
+
+### 55. Catching mechanism
+
+**Basic**
+1. Can one `try` block have more than one `catch` block?
+2. What is `catch(...)`? Where must it be written?
+3. If an `int` is thrown, will `catch (double d)` catch it?
+
+**Intermediate**
+4. Write a program with one `try` block and three `catch` blocks (for `int`, `char` and `double`).
+5. Why must a `catch` for a derived class be written before the `catch` for its base class?
+
+**Advanced**
+6. Write a function that throws an `int`, a `double` or a `string` depending on its argument.
+   Handle `int` and `double` with their own catch blocks and everything else with `catch(...)`.
+
+### 56. Rethrowing an exception
+
+**Basic**
+1. What is rethrowing an exception?
+2. Write the statement used to rethrow an exception.
+
+**Intermediate**
+3. Where can `throw;` (without a value) be used?
+4. Is a rethrown exception caught again by the same `try-catch`? Where does it go?
+
+**Advanced**
+5. Write a program in which a function catches a division-by-zero exception, prints a message,
+   and rethrows it so that `main()` handles it again.
+
+### 57. Function template
+
+**Basic**
+1. What is a function template? Write its general syntax.
+2. Is there any difference between `template <class T>` and `template <typename T>`?
+3. What is generic programming?
+
+**Intermediate**
+4. Write a function template `swapValues()` and use it to swap two `int`s and two `string`s.
+5. Why does `getMax(3, 4.5)` give an error for `template <class T> T getMax(T a, T b)`? How can
+   you fix it?
+
+**Advanced**
+6. Write a function template with two type parameters `template <class T1, class T2>`. Also
+   overload a template with a normal function of the same name and explain which one is called.
+
+### 58. Class template
+
+**Basic**
+1. What is a class template? Write its general syntax.
+2. How do you create an object of a class template `Box` that stores a `double`?
+
+**Intermediate**
+3. How is a member function of a class template defined outside the class? Write the syntax.
+4. Write a class template `Pair<T1, T2>` that stores two values of different types and prints them.
+
+**Advanced**
+5. Write a class template `Stack<T>` with `push()`, `pop()` and `isEmpty()`, and use it for both
+   `int` and `char`.
+6. What is a non-type template parameter? Write a class template `Array<T, SIZE>` as an example.
+
+### 59. Class template with inheritance
+
+**Basic**
+1. Can a class template be inherited? Name the three common cases.
+2. How is the base class written when a derived class inherits from a class template?
+
+**Intermediate**
+3. Write a normal class `IntChild` that inherits from `Base<int>`.
+4. Why do we write `this->data` inside a derived class template to use a base class member?
+
+**Advanced**
+5. Write a base class template `Shape<T>` and a derived class template `Circle<T>` that
+   calculates the area. Test it with `int` and `double`.
+
+### 60. Introduction to STL: containers, algorithms and iterators
+
+**Basic**
+1. What is STL? Name its three main parts.
+2. What is a container? Name any three containers.
+3. What is an iterator? What do `begin()` and `end()` return?
+
+**Intermediate**
+4. Name the three types of containers with two examples each.
+5. Write a program that uses `sort()`, `reverse()` and `count()` on a vector.
+
+**Advanced**
+6. Write a program that uses `find()` to search for a number in a vector, and prints its index
+   if found or "Not found" otherwise. Explain why the algorithm works on a normal array too.
+
+### 61. Container: vector
+
+**Basic**
+1. What is a vector? Which header file is needed?
+2. What do `push_back()`, `pop_back()` and `size()` do?
+3. What is the difference between `v[i]` and `v.at(i)`?
+
+**Intermediate**
+4. Write a program that stores 5 numbers in a vector and prints them using an iterator.
+5. Write a program using `insert()` and `erase()` on a vector.
+
+**Advanced**
+6. Write a program that stores marks in a vector, prints their sum and average, sorts them, and
+   prints the lowest and highest marks.
+
+### 62. Container: list
+
+**Basic**
+1. What is a `list` in STL? Which data structure does it use internally?
+2. Name two functions that a `list` has but a `vector` does not.
+3. Why can we not write `l[2]` for a `list`?
+
+**Intermediate**
+4. Write a program using `push_front()`, `push_back()`, `pop_front()` and `pop_back()` on a list.
+5. What does `unique()` do? Why should the list be sorted first?
+
+**Advanced**
+6. Give four differences between `vector` and `list`. Write a program that sorts a
+   `list<string>` of names and removes a given name using `remove()`.
+
+---
+
 # Answers
 
 ## Unit 1
@@ -622,3 +1120,182 @@ Coding questions have no fixed answer — check your output against what the que
     Must be used for `const` members, reference members, and member objects with no default
     constructor. Members are always initialized in the order they are **declared in the class**,
     not the order written in the list.
+
+## Unit 4
+
+31. Operator overloading gives an extra meaning to an existing operator so that it works with
+    objects of a class, using the keyword `operator` (e.g. `Complex operator+(Complex c)`). It is
+    compile-time polymorphism. Cannot be overloaded: `::`, `.`, `.*`, `?:`, `sizeof`. Rules: no new
+    operators can be made; at least one operand must be a class object; precedence, associativity
+    and number of operands cannot change; `=`, `()`, `[]`, `->` must be member functions.
+32. A unary operator works on one operand (`++`, `--`, unary `-`, `!`). As a member it takes 0
+    arguments; as a friend it takes 1. Postfix is told apart by a dummy `int` parameter:
+    `operator++(int)`. Prefix returns the new value, postfix returns the old value — so after
+    `Counter c(5); Counter r = c++;`, `c` is 6 and `r` is 5.
+33. A binary operator takes 1 argument as a member (the left object calls it: `p1.operator+(p2)`)
+    and 2 arguments as a friend (`operator+(p1, p2)`). For `3 * p` the left operand is an `int`, not
+    an object, so it cannot call a member function — a friend function `operator*(int, Point)` must
+    be used.
+34. Three kinds: basic → class, class → basic, class → class. Basic → class is done by a
+    constructor with one argument (conversion constructor), e.g. `Time(int totalMinutes)`, which
+    lets us write `Time t = 135;`. Writing `explicit` before such a constructor stops this automatic
+    conversion (only `Time t(135);` is then allowed).
+35. Class → basic is done by a casting operator function, e.g. `operator int() { return h*60+m; }`.
+    Rules: it must be a member function, has no return type written, takes no arguments, and must
+    return a value of the target type. Class A → class B: either a constructor `B(A a)` in class B,
+    or a casting operator `operator B()` in class A (not both).
+36. Inheritance makes a new class (derived/child/sub class) from an existing class (base/parent/
+    super class): `class Student : public Person { };`. It is an "is-a" relation. Advantages: code
+    reuse, less code, easy to extend. Not inherited: constructors, destructor, friend functions,
+    overloaded `=`. Private base members exist in the object but cannot be used directly.
+37. Types: single (A → B), multilevel (A → B → C), multiple (A + B → C), hierarchical (A → B, C,
+    D), and hybrid (a mix of two or more types, e.g. the diamond shape). Multiple inheritance syntax:
+    `class Child : public Father, public Mother { };`.
+38. Modes: public, protected, private. Default: `private` for `class`, `public` for `struct`.
+    `protected` members can be used in derived classes but not from `main()`; `private` members
+    cannot be used in derived classes. Public mode: public → public, protected → protected. Protected
+    mode: both → protected. Private mode: both → private. Private members are never directly
+    accessible — use a public/protected function of the base class (like `getA()`).
+39. Overriding = a derived class defines a function with the same name and same parameters as in
+    the base class; the derived version is used for a derived object. Overloading: different
+    parameters, same class, no inheritance needed. Overriding: same parameters, base and derived
+    classes, inheritance needed. Call the base version with `obj.Base::show();` or `Base::show();`
+    inside the derived class.
+40. Constructors run base → derived; destructors run derived → base (reverse). In multiple
+    inheritance, base constructors run in the order the bases are written after `:` — so for
+    `class C : public B, public A`, the order is B, A, C. Values are passed to a base parameterized
+    constructor through the initializer list: `Derived(int a, int b) : Base(a) { ... }`.
+41. Ambiguity = the compiler finds two members with the same name and cannot choose. It happens in
+    (1) multiple inheritance when two bases have the same member name, and (2) diamond inheritance
+    where the child gets two copies of the grandparent. Resolve with the scope resolution operator
+    (`m.Printer::show();`), by overriding the function in the child, or (for the diamond) with a
+    virtual base class. Same name in base and derived in single inheritance is not ambiguous — it is
+    overriding.
+42. Diamond problem: `B` and `C` both inherit `A`, and `D` inherits both `B` and `C`, so `D` gets two
+    copies of `A`. Virtual base class: `class B : virtual public A { };` (same for `C`) keeps only
+    one shared copy. Without `virtual` the grandparent constructor runs twice; with `virtual` it runs
+    once. It removes the ambiguity, the wasted memory and the double constructor call.
+43. "is-a" = inheritance (a Dog is an Animal); "has-a" = one class contains/uses another.
+    Composition: strong has-a, the part cannot live without the whole and is destroyed with it,
+    written as a member object (`Engine eng;`) — e.g. Car–Engine, House–Room. Aggregation: weak
+    has-a, the part lives on its own, written as a pointer/reference (`Teacher *t;`) — e.g.
+    Department–Teacher, Team–Player.
+
+## Unit 5
+
+44. Dynamic memory allocation = taking memory at run time, from the **heap**, using `new`, and
+    giving it back with `delete`. One value: `int *p = new int(5); delete p;`. Array:
+    `int *a = new int[n]; delete[] a;`. Use `delete` for a single value/object and `delete[]` for
+    an array — never mix them. Unlike `malloc()`/`free()`, `new`/`delete` call the constructor and
+    destructor, need no typecast, and `new` throws `bad_alloc` on failure. Set the pointer to
+    `NULL` after `delete` to avoid a dangling pointer.
+45. Dynamic constructor = a constructor that allocates memory with `new` for a pointer data
+    member, so each object gets exactly the memory it needs (e.g. `str = new char[strlen(s) + 1];`).
+    The destructor must free that memory with `delete`/`delete[]`, otherwise it leaks. Since the
+    class has a pointer member, copying needs a deep-copy copy constructor, otherwise two objects
+    share (and both delete) the same memory.
+46. Memory leak = memory taken with `new` that is never freed with `delete`; once the pointer is
+    lost, the memory cannot be used or freed. Reasons: forgetting `delete`, giving the pointer a
+    new address before deleting (as in `p = new int[10];` without `delete[] p;` first), no
+    destructor in a class that takes memory, `delete` instead of `delete[]`, non-virtual base
+    destructor. On failure, normal `new` throws `std::bad_alloc` (catch it with `try`/`catch`);
+    `new(nothrow)` returns `NULL` instead. Both come from the header `<new>`.
+47. Self-referential class = a class with a pointer to an object of its own class as a member,
+    e.g. `class Node { int data; Node *next; };`. An object member `Node n;` is not allowed because
+    its size would be infinite; a pointer has a fixed size. Used to build linked lists, stacks,
+    queues, trees and graphs. The last node's `next` is `NULL` to mark the end.
+48. Polymorphism = one name, many forms. Compile time (static/early binding): function
+    overloading and operator overloading, decided by the compiler, faster, no inheritance needed.
+    Run time (dynamic/late binding): virtual functions (overriding), decided while running, needs
+    inheritance and a base pointer/reference, more flexible. Overloading = same name, different
+    parameters (same class). Overriding = derived class redefines a base function with the same
+    name and same parameters.
+49. Binding = connecting a function call to the function body. Early binding happens at compile
+    time and is used for normal (non-virtual) functions — the **pointer type** decides, so a base
+    pointer to a derived object calls the **base** version. Late binding happens at run time for
+    virtual functions called through a base pointer/reference — the **object type** decides, so
+    the **derived** version runs. For non-virtual `f()` and virtual `g()`: `p->f()` → `Base::f`,
+    `p->g()` → `Derived::g`.
+50. Virtual function = a base class member function declared with `virtual` and overridden in
+    the derived class; through a base pointer/reference, the actual object's version runs.
+    Syntax: `virtual void show() { ... }`. Rules: same name, parameters and return type in the
+    derived class; works through a pointer/reference; cannot be `static`; if not overridden, the
+    base version is used; constructors cannot be virtual but destructors can. The compiler makes a
+    **vtable** (table of virtual function addresses) for each such class, and each object has a
+    hidden **vptr** pointing to its class's vtable; the call is looked up through it at run time.
+51. Pure virtual function = a virtual function with no body in the base class:
+    `virtual double area() = 0;`. Abstract class = a class with at least one pure virtual function;
+    its objects cannot be created, but pointers and references to it can. Concrete class = a class
+    that gives a body to all pure virtual functions; its objects can be created. If a derived
+    class does not override a pure virtual function, it also becomes abstract.
+52. Virtual destructor = a base class destructor declared `virtual ~Base() { }`. With it,
+    `delete p;` on `Base *p = new Derived;` runs `~Derived()` first and then `~Base()`. Without it,
+    normally only `~Base()` runs, so the derived part's memory leaks (officially undefined
+    behaviour). Rule: a class with any virtual function should have a virtual destructor.
+    Constructors cannot be virtual (the object and its vptr are not ready yet, and the exact class
+    must be known to create an object); destructors can be.
+
+## Unit 6
+
+53. Exception: a problem (error) that happens while the program is running, e.g. division by zero,
+    a file that cannot be opened, an index out of range. A compile-time error is found by the
+    compiler before running; an exception happens only at run time. Keywords: `try` (holds the
+    risky code), `throw` (raises the exception), `catch` (handles it). After `throw`, the rest of
+    the `try` block is skipped and control jumps to the matching `catch`; then the program goes on
+    after the `try-catch`. If no exception is thrown, all `catch` blocks are skipped. If no
+    `catch` matches, `terminate()` is called and the program ends abnormally.
+54. Syntax: `throw value;` — the value can be of any type (`int`, `char`, string literal,
+    `string`, an object). Throwing an object is useful because it can carry more information about
+    the error. When a function throws, the rest of the function is skipped and the exception goes
+    back to the caller's `catch`. Standard exceptions in `<stdexcept>`: `runtime_error`,
+    `out_of_range`, `invalid_argument` (all based on `exception`); `what()` returns the error
+    message. Old `throw(int)` lists after a function are deprecated; `noexcept` means the function
+    throws nothing.
+55. Yes, one `try` can have many `catch` blocks; they are checked from top to bottom and only the
+    first matching one runs. `catch(...)` catches an exception of any type and must be the last
+    catch block. There is no automatic type conversion, so a thrown `int` is not caught by
+    `catch (double)`. A base class catch also catches derived objects, so the derived class catch
+    must come before the base class catch, otherwise it can never run.
+56. Rethrowing: a `catch` block handles an exception partly and then passes the same exception on
+    to an outer `try-catch` using `throw;` (no value). It can be used only inside a catch block
+    (or a function called from it). The rethrown exception is not caught by the same `try-catch`
+    again — it goes to the next outer `try` block (usually in the caller).
+57. Function template: one function written with a placeholder type, e.g.
+    `template <class T> T getMax(T a, T b)`. The compiler makes a separate function for each type
+    used. `class` and `typename` mean the same here. Generic programming = writing code that works
+    for any data type. `getMax(3, 4.5)` fails because `T` cannot be both `int` and `double`; fix it
+    with `getMax<double>(3, 4.5)`. A template can have many type parameters
+    (`template <class T1, class T2>`) and can be overloaded; if a normal function is an exact
+    match, it is preferred over the template.
+58. Class template: a class written with a placeholder type: `template <class T> class Box { T value; ... };`.
+    The type must be given when creating an object: `Box<double> b(2.5);`. Member function outside
+    the class: `template <class T> void Box<T>::show() { ... }`. A class template can have many
+    type parameters (`Pair<T1, T2>`), default arguments (`template <class T = int>`), and non-type
+    parameters (a fixed value like `int SIZE`, used as `Array<int, 5>`).
+59. Yes. Three cases: template derived from template (`template <class T> class D : public Base<T>`),
+    normal class derived from a fixed type (`class IntChild : public Base<int>`), and template
+    derived from a normal class (`template <class T> class Square : public Shape`). The base must
+    always be written with its type (`Base<T>` / `Base<int>`), and the derived constructor calls
+    `Base<T>(value)` in the initializer list. Inside a derived class template, base members must be
+    used as `this->data` (or `Base<T>::data`), because the compiler does not look inside a base
+    that depends on `T`.
+60. STL (Standard Template Library): ready-made class and function templates. Three parts:
+    containers (store data — sequence: `vector`, `list`, `deque`; associative: `set`, `map`;
+    adapters: `stack`, `queue`), algorithms (functions in `<algorithm>` like `sort`, `reverse`,
+    `find`, `count`, working on a range `[begin, end)`), and iterators (pointer-like objects that
+    connect algorithms to containers; `*it` gives the element, `++it` moves ahead). `begin()`
+    points to the first element; `end()` points one past the last. `find()` returns the end
+    iterator if not found. Algorithms work on arrays too because a pointer works like an iterator:
+    `sort(arr, arr + n)`.
+61. Vector: a dynamic array that grows/shrinks by itself; header `<vector>`. `push_back(x)` adds at
+    the end, `pop_back()` removes the last element, `size()` gives the number of elements. Other
+    functions: `front()`, `back()`, `insert(it, x)`, `erase(it)`, `clear()`, `empty()`. `v[i]`
+    does no range check; `v.at(i)` checks and throws `out_of_range` for a wrong index. Random
+    access is fast; insert/delete in the middle or front is slow (elements shift).
+62. List: an STL container that works as a doubly linked list; header `<list>`. It has
+    `push_front()` and `pop_front()` (vector does not), plus its own `sort()`, `reverse()`,
+    `remove(x)` (removes all elements equal to `x`) and `unique()` (removes consecutive
+    duplicates, so sort first to remove all duplicates). There is no index (`l[2]` does not exist)
+    because nodes are not next to each other in memory; you must walk with an iterator. Vector vs
+    list: array vs linked list; random access vs none; slow vs fast insert/delete in the middle;
+    `sort(v.begin(), v.end())` vs `l.sort()`.
